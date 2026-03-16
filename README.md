@@ -68,3 +68,129 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+📌 MiniBlog - React + Firebase
+
+Este projeto consiste em uma aplicação de MiniBlog desenvolvida utilizando React no frontend e Firebase como backend. A aplicação permite que usuários criem contas, façam login e gerenciem publicações dentro de um sistema simples de blog.
+
+O principal objetivo do projeto é praticar e demonstrar o uso de Hooks no React, além de explorar conceitos importantes como autenticação, gerenciamento de estado global, rotas protegidas e integração com banco de dados em tempo real.
+
+🚀 Funcionalidades
+
+Cadastro de usuários
+
+Autenticação de login
+
+Criação de posts
+
+Edição de posts
+
+Exclusão de posts
+
+Busca e filtragem de posts
+
+Rotas protegidas para usuários autenticados
+
+Gerenciamento de estado global
+
+🛠 Tecnologias Utilizadas
+
+React – biblioteca para construção da interface.
+
+Firebase – utilizado para autenticação e banco de dados.
+
+React Router – gerenciamento de rotas da aplicação.
+
+Context API – controle de estado global.
+
+JavaScript – linguagem principal do projeto.
+
+CSS – estilização da interface.
+
+📚 Conceitos Aplicados
+🔐 Autenticação de Usuários
+
+A autenticação é realizada utilizando o Firebase Authentication, permitindo que usuários se registrem e façam login na plataforma. Após a autenticação, o sistema mantém o usuário logado utilizando controle de estado global.
+
+🧭 Rotas Protegidas
+
+A aplicação utiliza o React Router para navegação entre páginas. Algumas rotas são protegidas, ou seja, apenas usuários autenticados podem acessá-las, como:
+
+Criar post
+
+Editar post
+
+Dashboard do usuário
+
+Caso o usuário não esteja autenticado, ele é redirecionado para a página de login.
+
+⚙️ Uso de Hooks
+
+Um dos focos principais do projeto é o uso de Hooks customizados para organizar e reutilizar lógica dentro da aplicação.
+
+Os hooks são utilizados para operações como:
+
+📥 Resgatar dados (Fetch)
+
+Recuperação de posts armazenados no banco de dados do Firebase.
+
+➕ Inserção de dados
+
+Permite que usuários criem novas publicações.
+
+✏️ Atualização de dados (Update)
+
+Usuários podem editar seus próprios posts.
+
+❌ Deleção de dados
+
+Permite excluir posts do banco de dados.
+
+🔎 Query e busca
+
+Utilização de consultas no banco de dados para buscar posts por palavras-chave ou filtros.
+
+🌐 Context API
+
+A Context API é utilizada para gerenciar informações globais da aplicação, principalmente:
+
+Estado do usuário autenticado
+
+Controle de login/logout
+
+Compartilhamento de dados entre componentes
+
+Isso evita o problema de prop drilling, tornando a arquitetura do projeto mais organizada.
+
+📂 Estrutura Geral do Projeto
+
+A aplicação é organizada em diferentes camadas para facilitar manutenção e escalabilidade:
+
+Pages – páginas principais da aplicação
+
+Components – componentes reutilizáveis
+
+Hooks – hooks customizados para lógica de dados
+
+Context – gerenciamento de estado global
+
+Services – integração com o Firebase
+
+🎯 Objetivo do Projeto
+
+Este projeto foi desenvolvido com o objetivo de:
+
+Praticar React avançado
+
+Trabalhar com hooks customizados
+
+Integrar aplicações com Firebase
+
+Implementar autenticação de usuários
+
+Criar rotas protegidas
+
+Aplicar boas práticas de organização de código
+
+✅ Esse projeto simula um sistema simples de blog, onde usuários podem compartilhar conteúdos e gerenciar suas próprias publicações.
